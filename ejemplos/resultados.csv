@@ -1,0 +1,13 @@
+archivo,etiqueta,autenticidad_prediccion,nivel,contexto
+flores.jpeg,real,real,sin_evidencia,-
+selfie.jpeg,real,real,sin_evidencia,-
+ifsul.jpeg,real,real,sin_evidencia,-
+arbol.jpeg,real,real,sin_evidencia,-
+gatoia.jpeg,ia,ia,ia_probable,-
+gatoreal.jpeg,real,real,sin_evidencia,-
+chica_midjourney.jpg,ia,ia,ia_probable,-
+paisaje.jpeg,real,real,sin_evidencia,-
+IncendioRivera.png,fuera_de_contexto,ia,ia_declarada,no_disponible
+edificio_derrumbe.png,ia,ia,ia_probable,-
+corpoelec_apagon.png,fuera_de_contexto,real,sin_evidencia,no_disponible
+perro_bebe.png,ia,ia,ia_probable,-

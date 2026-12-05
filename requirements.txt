@@ -1,0 +1,15 @@
+streamlit>=1.40
+Pillow>=10.0
+requests>=2.31
+ddgs>=9.0
+# Detector de imágenes generadas por IA (ItsNotAI v2, modelo existente de Hugging Face)
+transformers>=4.40
+torch>=2.2
+huggingface_hub>=0.23
+# Lectura de texto de capturas (EasyOCR local; Tesseract y Gemini como respaldo)
+easyocr>=1.7
+pytesseract>=0.3.10
+# Búsqueda inversa de imágenes (opcional; si falta, se usa Gemini)
+google-lens-scraper
+# Tests
+pytest>=8.0
